@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 720px; overflow: hidden; }
+  body {
+    font-family: 'Cairo', 'Noto Naskh Arabic', sans-serif;
+    background: #f6f7fb;
+    color: #171923;
+    padding: 54px 60px;
+    display: flex; flex-direction: column;
+  }
+  .head { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 34px; }
+  .kicker { font-size: 16px; font-weight: 800; color: #2942ee; letter-spacing: .2px; }
+  h2 { font-size: 40px; font-weight: 900; line-height: 1.2; margin-top: 6px; letter-spacing: -.6px; }
+  .note { font-size: 15px; color: #6b7280; text-align: left; max-width: 300px; line-height: 1.6; }
+  .flow { flex: 1; display: flex; align-items: stretch; gap: 14px; }
+  .step {
+    flex: 1; background: #fff; border: 1px solid #e4e7ee; border-radius: 18px;
+    padding: 24px 20px; display: flex; flex-direction: column; gap: 12px;
+    box-shadow: 0 10px 30px rgba(17,24,39,.05);
+  }
+  .step .n {
+    width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center;
+    font-weight: 900; font-size: 18px; color: #fff; background: #2942ee;
+  }
+  .step:nth-child(3) .n { background: #3b5bff; }
+  .step:nth-child(5) .n { background: #f57d00; }
+  .step:nth-child(7) .n { background: #171923; }
+  .step h3 { font-size: 25px; font-weight: 900; }
+  .step p { font-size: 15px; line-height: 1.7; color: #5b6270; }
+  .step .ex { margin-top: auto; font-size: 13px; line-height: 1.6; color: #2942ee; background: #eef1ff; padding: 10px 12px; border-radius: 10px; font-weight: 600; }
+  .plus { display: grid; place-items: center; font-size: 26px; font-weight: 900; color: #9aa3b5; width: 18px; flex: 0 0 18px; }
+  .footer { display: flex; align-items: center; justify-content: space-between; margin-top: 28px; padding-top: 18px; border-top: 1px solid #dfe3ec; }
+  .footer .brand { font-size: 16px; font-weight: 900; color: #171923; display: flex; align-items: center; gap: 9px; }
+  .footer .brand i { width: 22px; height: 22px; border-radius: 6px; background: #2942ee; display: block; }
+  .footer .url { font-size: 14px; color: #7a8194; }
+</style>
+</head>
+<body>
+  <div class="head">
+    <div>
+      <div class="kicker">قاعدة عملية</div>
+      <h2>معادلة الوصفة التي تعطي نتيجة قابلة للاستخدام</h2>
+    </div>
+    <div class="note">الوصفة ليست «برومبت سحري»، بل خمسة عناصر تحدد ما تريده وكيف تراجعه.</div>
+  </div>
+  <div class="flow">
+    <div class="step"><div class="n">1</div><h3>السياق</h3><p>من أنت، وما وضعك، وما الذي تعرفه الأداة عن المهمة؟</p><div class="ex">مدير مشتريات، مورد تأخر، علاقة عمل قائمة</div></div>
+    <div class="plus">+</div>
+    <div class="step"><div class="n">2</div><h3>الهدف</h3><p>ماذا تريد أن يحدث بعد الإجابة؟ قرار، رسالة، خطة، أم فهم؟</p><div class="ex">بريد متابعة يحافظ على العلاقة</div></div>
+    <div class="plus">+</div>
+    <div class="step"><div class="n">3</div><h3>القيود</h3><p>الطول، النبرة، ما لا تريده، والمعلومات التي لا يجوز اختراعها.</p><div class="ex">120 كلمة، بلا اعتذار مفرط، بلا أرقام غير مؤكدة</div></div>
+    <div class="plus">+</div>
+    <div class="step"><div class="n">4</div><h3>الصيغة</h3><p>جدول، نقاط، بريد، قائمة فحص، أو مقارنة قابلة للنسخ.</p><div class="ex">بريد + نسخة قصيرة لواتساب</div></div>
+    <div class="plus">+</div>
+    <div class="step"><div class="n">5</div><h3>المراجعة</h3><p>تحقق بشري من الأرقام والأسماء والمصادر قبل الاستخدام.</p><div class="ex">راجع الموعد والاسم قبل الإرسال</div></div>
+  </div>
+  <div class="footer">
+    <div class="brand"><i></i> نبض التقنية — دليل عملي</div>
+    <div class="url">nabdelteqnia7s.blogspot.com</div>
+  </div>
+</body>
+</html>
